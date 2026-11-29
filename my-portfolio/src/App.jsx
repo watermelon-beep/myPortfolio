@@ -1,0 +1,21 @@
+import { useState } from 'react'
+import Hero from './sections/Hero'
+import Header from './components/Header'
+import List from './components/List'
+
+function App() {
+
+  return (
+    <Hero>
+      <Header>
+        <List>Home</List>
+        <List>About</List>
+        <List>Services</List>
+        <List>Projects</List>
+        <List>Contacts</List>
+      </Header>
+    </Hero>
+  )
+}
+
+export default App
