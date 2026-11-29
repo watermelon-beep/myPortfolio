@@ -7,7 +7,7 @@ function Header({ children }) {
                         justify-center 
                         items-center
                         font-bold">
-            <ul className="flex gap-40 min-h-20 items-center justify-center">
+            <ul className="flex gap-20 min-h-20 items-center justify-center">
                 {children}
             </ul>
         </div>
