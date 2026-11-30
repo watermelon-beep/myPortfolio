@@ -30,7 +30,7 @@ function Home() {
                     <p className="text-white text-1xl">
                         I enjoy creating functional, clean, and user-friendly websites while continuously learning new technologies.
                     </p>
-                    <div className="flex mt-20 justify-evenly w-full">
+                    <div className="flex mt-20 justify-baseline gap-5 w-full">
                         <button className="min-h-17 min-w-50 bg-[rgb(166,138,100)] rounded-2xl text-[rgb(237,229,218)] font-bold">View my Work</button>
                         <button className="min-h-17 min-w-50 rounded-2xl text-[rgb(166,138,100)] font-bold border-[rgb(166,138,100)] border-2">Contact Me</button>
                     </div>

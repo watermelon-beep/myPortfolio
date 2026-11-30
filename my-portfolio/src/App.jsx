@@ -5,6 +5,8 @@ import List from './components/List'
 import Container from './components/Container'
 import Home from './sections/Home'
 import About from './sections/About'
+import Services from './sections/Services'
+
 function App() {
 
   return (
@@ -19,6 +21,7 @@ function App() {
       <Container>
         <Home/>
         <About />
+        <Services />
       </Container>
     </Hero>
   )

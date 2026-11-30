@@ -14,13 +14,22 @@ function About() {
                 <img className={imgClass} src="src/assets/images/meow-removebg-preview.png" alt="" />
                 <img className={imgClass} src="src/assets/images/meow-removebg-preview.png" alt="" />
             </div>
-            <div className="flex gap-30 mt-50 bg-[rgb(237,229,218)] pl-10 pr-10 rounded-2xl">
-                <p className="mt-10 flex items-center text-2xl">
-                I've built a Lost and Found System, a Patient Record System for a barangay health clinic, and an elementary school portal.<br/>
-                 Working on these taught me how to plan a system from start to finish, <br/> from designing the database and data flow to building a clean, 
-                 easy-to-use interface.
-                </p>
+            <div className="flex gap-30 mt-50 bg-[rgb(237,229,218)] pl-10 pr-10 pb-10 rounded-2xl">
+                <div className="flex flex-col items-baseline gap-20 justify-center">
+                    <h1 className="text-4xl font-bold mt-20 text-[rgb(61,51,43)] border-b-2">
+                        What I build?
+                    </h1>
+                    <p className="mt-10 flex items-center text-2xl">
+                        I've built a Lost and Found System, a Patient Record System for a barangay health clinic, and an elementary school portal.<br/>
+                        Working on these taught me how to plan a system from start to finish, <br/> from designing the database and data flow to building a clean, 
+                        easy-to-use interface.
+                    </p>
+                    <button className="border-[rgb(61,51,43)] border-b-2 min-h-10 min-w-40 font-bold text-[rgb(61,51,43)] rounded-2xl transition-opacity hover:opacity-50">My Skills</button>
+                </div>
                 <img className="" src="src/assets/images/meow-removebg-preview.png" alt="" />
+            </div>
+            <div>
+
             </div>
         </div>
         
