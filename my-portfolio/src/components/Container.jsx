@@ -5,7 +5,8 @@ function Container({ children }) {
                         flex-col
                         ml-50
                         mr-50
-                        mt-10">
+                        mt-10
+                        gap-50">
             {children}
         </div>
     );

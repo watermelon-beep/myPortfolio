@@ -4,7 +4,7 @@ import Header from './components/Header'
 import List from './components/List'
 import Container from './components/Container'
 import Home from './sections/Home'
-
+import About from './sections/About'
 function App() {
 
   return (
@@ -18,6 +18,7 @@ function App() {
       </Header>
       <Container>
         <Home/>
+        <About />
       </Container>
     </Hero>
   )

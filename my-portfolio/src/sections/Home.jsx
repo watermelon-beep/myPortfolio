@@ -36,9 +36,6 @@ function Home() {
                     </div>
                 </div>
             </div>
-            <div className="h-screen w-dvh bg-amber-300">
-
-            </div>
         </div>
     );
 }
